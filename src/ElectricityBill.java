@@ -44,7 +44,10 @@ public class ElectricityBill {
     }
     public static void main(String[] args) {
         ElectricityBill eb = new ElectricityBill();
-        eb.setUnitsConsumed(250);
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the number of units consumed: ");
+        int n = sc.nextInt();
+        eb.setUnitsConsumed(n);
         eb.calculateBill();
         eb.display();
     }
