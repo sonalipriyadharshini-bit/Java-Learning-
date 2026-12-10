@@ -1,0 +1,5 @@
+Student Details:
+Student Name: Sonali
+Roll No: 86
+Department: MCA
+Mark: 90
